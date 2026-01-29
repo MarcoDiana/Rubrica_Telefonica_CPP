@@ -1,0 +1,21 @@
+# Cartelle di build di Visual Studio
+x64/
+Debug/
+Release/
+.vs/
+
+# File eseguibili e di output
+*.exe
+*.dll
+*.obj
+*.pdb
+*.ilk
+
+# Database 
+*.db
+
+# File temporanei vari
+*.log
+*.tlog
+*.idb
+*.ipch
